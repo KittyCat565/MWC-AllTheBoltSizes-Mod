@@ -1,0 +1,9 @@
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\bin\Release\AllTheBoltSizes.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\bin\Release\System.Data.DataSetExtensions.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\bin\Release\System.Xml.Linq.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\bin\Release\de\System.Xml.Linq.resources.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\bin\Release\de\System.Data.DataSetExtensions.resources.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\obj\Release\AllTheBoltSizes.csproj.AssemblyReference.cache
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\obj\Release\AllTheBoltSizes.csproj.CoreCompileInputs.cache
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\obj\Release\AllTheBo.3DDE8A6E.Up2Date
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\AllTheBoltSizes\AllTheBoltSizes-main\obj\Release\AllTheBoltSizes.dll

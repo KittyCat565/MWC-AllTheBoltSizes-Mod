@@ -1,0 +1,9 @@
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\obj\Release\DisplayBoltSizes.csproj.AssemblyReference.cache
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\obj\Release\DisplayBoltSizes.csproj.CoreCompileInputs.cache
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\bin\Release\DisplayBoltSizes.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\bin\Release\System.Data.DataSetExtensions.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\bin\Release\System.Xml.Linq.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\bin\Release\de\System.Xml.Linq.resources.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\bin\Release\de\System.Data.DataSetExtensions.resources.dll
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\obj\Release\DisplayB.4C87D0E5.Up2Date
+C:\Users\Admin\AppData\Roaming\!VS CODE\Projects\MWC_MODLOADER\MWC_MODS\DisplayBoltSizes_MWC\MSC-DisplayBoltSizes-main\obj\Release\DisplayBoltSizes.dll
